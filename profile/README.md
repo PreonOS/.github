@@ -6,11 +6,11 @@
 
 <br />
 
-[![Stage: Private Preview](https://img.shields.io/badge/stage-private%20preview-0A5EA8?style=flat-square)](#platform-trajectory)
-[![Deployment: Device · Edge · Cloud-Ready](https://img.shields.io/badge/deployment-device%20%C2%B7%20edge%20%C2%B7%20cloud--ready-090D16?style=flat-square)](#deployment-model)
-[![Security: Policy-Enforced & Encrypted](https://img.shields.io/badge/security-policy--enforced%20%26%20encrypted-0A5EA8?style=flat-square)](#trust-and-security-principles)
-[![Protocol: MCP Ready](https://img.shields.io/badge/protocol-MCP%20ready-4FA8D1?style=flat-square)](#platform-pillars)
-[![Inquiries: Partner With Us](https://img.shields.io/badge/inquiries-partner%20with%20us-1D2738?style=flat-square)](#partner-with-us)
+[![Stage: Private Preview](https://img.shields.io/badge/stage-private%20preview-475569?style=flat-square)](#platform-trajectory)
+[![Deployment: Device · Edge · Cloud-Ready](https://img.shields.io/badge/deployment-device%20%C2%B7%20edge%20%C2%B7%20cloud--ready-0B0E13?style=flat-square)](#deployment-model)
+[![Security: Policy-Enforced & Encrypted](https://img.shields.io/badge/security-policy--enforced%20%26%20encrypted-475569?style=flat-square)](#trust-and-security-principles)
+[![Protocol: MCP Ready](https://img.shields.io/badge/protocol-MCP%20ready-64748B?style=flat-square)](#platform-pillars)
+[![Inquiries: Partner With Us](https://img.shields.io/badge/inquiries-partner%20with%20us-1B222D?style=flat-square)](#partner-with-us)
 
 ---
 
