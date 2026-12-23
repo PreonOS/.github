@@ -24,6 +24,40 @@ Modern AI agent systems force an unnecessary trade-off: surrender sensitive oper
 
 Define agents, skills, workflows, scoped storage, policies, and adaptive UI once — then execute them wherever your data and users live, with deterministic governance and zero mandatory cloud lock-in.
 
+---
+
+## Examples of what you can build
+
+<details open>
+<summary>Health — A child's 12-month therapy plan</summary>
+
+![Health — A child's 12-month therapy plan](../assets/examples/hero-health.gif)
+
+</details>
+
+<details>
+<summary>IT — A scrum team taking a feature from story to release.</summary>
+
+![IT — A scrum team taking a feature from story to release.](../assets/examples/hero-it.gif)
+
+</details>
+
+<details>
+<summary>Law — A practice case argued before a judge and jury.</summary>
+
+![Law — A practice case argued before a judge and jury.](../assets/examples/hero-law.gif)
+
+</details>
+
+<details>
+<summary>Home — A calmer week for the whole household.</summary>
+
+![Home — A calmer week for the whole household.](../assets/examples/hero-home.gif)
+
+</details>
+
+---
+
 ```mermaid
 flowchart TB
     subgraph L1["Ecosystem & Surfaces"]
@@ -42,47 +76,17 @@ flowchart TB
         C3["Managed Cloud (Roadmap)"]
     end
     L1 --> L2 --> L3
+
+    classDef surface fill:#0369A1,stroke:#38BDF8,stroke-width:2px,color:#FFFFFF
+    classDef runtime fill:#5B21B6,stroke:#A78BFA,stroke-width:2px,color:#FFFFFF
+    classDef fabric fill:#065F46,stroke:#34D399,stroke-width:2px,color:#FFFFFF
+    class A1,A2,A3 surface
+    class B1,B2,B3 runtime
+    class C1,C2,C3 fabric
+    style L1 fill:#082F49,stroke:#0EA5E9,stroke-width:2px,color:#FFFFFF
+    style L2 fill:#2E1065,stroke:#8B5CF6,stroke-width:2px,color:#FFFFFF
+    style L3 fill:#022C22,stroke:#10B981,stroke-width:2px,color:#FFFFFF
 ```
-
----
-
-## Examples of what you can build
-
-<details open>
-<summary>Health — A child's 12-month therapy plan</summary>
-
-[![Health — A child's 12-month therapy plan](../assets/examples/hero-health-poster.webp)](../assets/examples/hero-health.mp4)
-
-<sub><a href="../assets/examples/hero-health.mp4">Watch video (MP4)</a></sub>
-
-</details>
-
-<details>
-<summary>IT — A scrum team taking a feature from story to release.</summary>
-
-[![IT — A scrum team taking a feature from story to release.](../assets/examples/hero-it-poster.webp)](../assets/examples/hero-it.mp4)
-
-<sub><a href="../assets/examples/hero-it.mp4">Watch video (MP4)</a></sub>
-
-</details>
-
-<details>
-<summary>Law — A practice case argued before a judge and jury.</summary>
-
-[![Law — A practice case argued before a judge and jury.](../assets/examples/hero-law-poster.webp)](../assets/examples/hero-law.mp4)
-
-<sub><a href="../assets/examples/hero-law.mp4">Watch video (MP4)</a></sub>
-
-</details>
-
-<details>
-<summary>Home — A calmer week for the whole household.</summary>
-
-[![Home — A calmer week for the whole household.](../assets/examples/hero-home-poster.webp)](../assets/examples/hero-home.mp4)
-
-<sub><a href="../assets/examples/hero-home.mp4">Watch video (MP4)</a></sub>
-
-</details>
 
 ---
 
