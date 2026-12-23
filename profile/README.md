@@ -46,6 +46,46 @@ flowchart TB
 
 ---
 
+## Examples of what you can build
+
+<details open>
+<summary>Health — A child's 12-month therapy plan</summary>
+
+[![Health — A child's 12-month therapy plan](../assets/examples/hero-health-poster.webp)](../assets/examples/hero-health.mp4)
+
+<sub><a href="../assets/examples/hero-health.mp4">Watch video (MP4)</a></sub>
+
+</details>
+
+<details>
+<summary>IT — A scrum team taking a feature from story to release.</summary>
+
+[![IT — A scrum team taking a feature from story to release.](../assets/examples/hero-it-poster.webp)](../assets/examples/hero-it.mp4)
+
+<sub><a href="../assets/examples/hero-it.mp4">Watch video (MP4)</a></sub>
+
+</details>
+
+<details>
+<summary>Law — A practice case argued before a judge and jury.</summary>
+
+[![Law — A practice case argued before a judge and jury.](../assets/examples/hero-law-poster.webp)](../assets/examples/hero-law.mp4)
+
+<sub><a href="../assets/examples/hero-law.mp4">Watch video (MP4)</a></sub>
+
+</details>
+
+<details>
+<summary>Home — A calmer week for the whole household.</summary>
+
+[![Home — A calmer week for the whole household.](../assets/examples/hero-home-poster.webp)](../assets/examples/hero-home.mp4)
+
+<sub><a href="../assets/examples/hero-home.mp4">Watch video (MP4)</a></sub>
+
+</details>
+
+---
+
 ## Platform Pillars
 
 ### 1. Governed AI Agent Harness
